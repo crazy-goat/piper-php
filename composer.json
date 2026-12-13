@@ -17,9 +17,9 @@
     ],
     "require-dev": {
         "friendsofphp/php-cs-fixer": "3.95.27",
-        "phpstan/phpstan": "2.3.1",
+        "phpstan/phpstan": "2.4.0",
         "phpunit/phpunit": "10.5.63",
-        "rector/rector": "2.6.7"
+        "rector/rector": "2.9.4"
     },
     "scripts": {
         "lint": "bin/lint.sh",

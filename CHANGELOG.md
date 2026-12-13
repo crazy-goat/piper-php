@@ -15,6 +15,13 @@ All notable changes to this project are documented here, following
   replaces Dependabot PR #3.
 - libpiper now installs the espeak-ng data to `share/espeak-ng-data` instead of `espeak-ng-data`;
   `make build-libs`, CI and the release workflow use the new path.
+- PHPStan is upgraded from 2.3.1 to 2.4.0 and Rector is upgraded from 2.6.7 to 2.9.4, as Rector
+  2.9.4 is required to run with PHPStan 2.4.0. The Rector configuration uses
+  `withPhpSets(php82: true)` instead of the deprecated `LevelSetList::UP_TO_PHP_82`, and the
+  removed `SetList::EARLY_RETURN` set is dropped because its rules now live in
+  `SetList::CODE_QUALITY`. The locked `symfony/filesystem` is updated from v7.4.18 to v7.4.26
+  to fix CVE-2026-135803. Dependabot now groups `phpstan/phpstan` and `rector/rector` so
+  the two tools always move together.
 
 ### Removed
 
