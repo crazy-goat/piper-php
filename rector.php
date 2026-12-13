@@ -3,7 +3,6 @@
 declare(strict_types=1);
 
 use Rector\Config\RectorConfig;
-use Rector\Set\ValueObject\LevelSetList;
 use Rector\Set\ValueObject\SetList;
 
 return RectorConfig::configure()
@@ -14,11 +13,10 @@ return RectorConfig::configure()
         __DIR__ . '/tests',
     ])
     ->withPhpVersion(\Rector\ValueObject\PhpVersion::PHP_82)
+    ->withPhpSets(php82: true)
     ->withSets([
-        LevelSetList::UP_TO_PHP_82,
         SetList::DEAD_CODE,
         SetList::CODE_QUALITY,
         SetList::TYPE_DECLARATION,
         SetList::PRIVATIZATION,
-        SetList::EARLY_RETURN,
     ]);
