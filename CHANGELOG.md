@@ -8,10 +8,8 @@ All notable changes to this project are documented here, following
 
 ### Changed
 
-- libpiper (the `piper1-gpl` submodule) is upgraded from v1.4.1 to v1.8.0 (ONNX Runtime stays at
-  1.22.0 for glibc). The `piper.h` changes are additive (`piper_create_with_options`,
-  `piper_version`, `EXPORT_SYMBOL`), so the FFI definitions and the public PHP API are
-  unchanged. This is the upgrade part of #21; its musl part is replaced by #26 below. It also
+- libpiper (the `piper1-gpl` submodule) is upgraded from v1.4.1 to v1.9.0 (ONNX Runtime stays at
+  1.22.0 for glibc). The `piper.h` changes are additive: the v1.8 additions (`piper_create_with_options`, `piper_version`, `EXPORT_SYMBOL`) and, in v1.9, a trailing ABI-versioned `openjtalk_dict_dir` field in `piper_create_options` plus the documented `piper_synthesize_next` final-chunk return. The FFI definitions and the public PHP API are unchanged. This is the upgrade part of #21; its musl part is replaced by #26 below. It also
   replaces Dependabot PR #3.
 - libpiper now installs the espeak-ng data to `share/espeak-ng-data` instead of `espeak-ng-data`;
   `make build-libs`, CI and the release workflow use the new path.
