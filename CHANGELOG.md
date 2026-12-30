@@ -98,16 +98,16 @@ Tag only, no GitHub Release was published.
   `make test-integration` and composer test scripts.
 - CI builds libpiper once and shares the artifacts between jobs; the release is created on a tag.
 
+### Changed
+
+- README: PHP version badge, `install-deps` usage and the current Piper repository
+  (OHF-Voice/piper1-gpl).
+
 ### Fixed
 
 - Double free in `LoadedModel` when a model was freed explicitly and again by the destructor.
 - Warning from `file_get_contents` in `VoiceInfo`.
 - Constructor properties are `readonly`; lint issues in `tests/`.
-
-### Changed
-
-- README: PHP version badge, `install-deps` usage and the current Piper repository
-  (OHF-Voice/piper1-gpl).
 
 ## [0.1.5] - 2026-03-30
 
