@@ -39,7 +39,8 @@ In `CHANGELOG.md`:
 
 - Rename `## [Unreleased]` to `## [X.Y.Z] - YYYY-MM-DD`.
 - Add a fresh empty `## [Unreleased]` above it.
-- Group entries under Added, Changed, Deprecated, Removed, Fixed, Security.
+- Group entries under Added, Changed, Deprecated, Removed, Fixed, Security, in
+  this order, omitting the sections a release does not need.
 - Update the compare links at the bottom, if the file has them.
 - No version is stored in any file (`composer.json` has no `version` field; the tag is
   the version).
